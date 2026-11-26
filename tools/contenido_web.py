@@ -70,56 +70,6 @@ PORTADA = {
 
 LEIDO = {"es": "<p>Le&iacute;do en el c&oacute;digo.</p>", "en": "<p>Read in the code.</p>"}
 
-HALLAZGOS = {
-    "es": [
-        ("Una capa que para la mitad de los golpes",
-         "<p>En las escenas de acci&oacute;n cada golpe quita un punto de vida "
-         "y se empieza con 20 (<code>p11:A7C5</code>). Si se lleva el objeto 11, "
-         "la capa (&#12510;&#12531;&#12488;), solo cuenta un golpe de cada dos "
-         "(<code>p11:A7B8</code>).</p>" + LEIDO["es"]),
-        ("La contrase&ntilde;a es la partida entera",
-         "<p>Los 62 bytes de la partida (desde <code>0xEB40</code>) m&aacute;s "
-         "un CRC-16 (polinomio <code>0xA001</code>), todo mezclado con una clave: "
-         "130 letras (<code>p14:BAAC</code>). Si el CRC no cuadra, no se carga "
-         "(<code>p14:BCEA</code>).</p>" + LEIDO["es"]),
-        ("Graba en otro cartucho",
-         "<p>Adem&aacute;s de cinta y disco, busca en las ranuras un cartucho "
-         "con &laquo;YZ&raquo; en <code>0x4010</code> y le habla por "
-         "<code>0x8000</code> (<code>p01:60CB</code>).</p>" + LEIDO["es"]),
-        ("En la historia, el protagonista eres t&uacute;",
-         "<p>La historia pone &laquo;&#12354;&#12394;&#12383;&raquo; "
-         "(&laquo;t&uacute;&raquo;) como primer nombre antes de presentar a los "
-         "personajes (<code>p04:6E5D</code>).</p>" + LEIDO["es"]),
-        ("Los jefes se dibujan con fichas",
-         "<p>Ninguno de los nueve es un sprite: se pintan en la pantalla de "
-         "nombres al aparecer. El de la escena 1 baja fila a fila hasta "
-         "su sitio (<code>p10:8E0D</code>).</p>" + LEIDO["es"]),
-    ],
-    "en": [
-        ("A cloak that stops half the hits",
-         "<p>In the action scenes each hit takes one point of life and you "
-         "start with 20 (<code>p11:A7C5</code>). Carrying item 11, the cloak "
-         "(&#12510;&#12531;&#12488;), only one hit in two counts "
-         "(<code>p11:A7B8</code>).</p>" + LEIDO["en"]),
-        ("The password is the whole game",
-         "<p>The 62 bytes of the game (from <code>0xEB40</code>) plus a CRC-16 "
-         "(polynomial <code>0xA001</code>), all mixed with a key: 130 letters "
-         "(<code>p14:BAAC</code>). If the CRC does not match, it is not loaded "
-         "(<code>p14:BCEA</code>).</p>" + LEIDO["en"]),
-        ("It saves to another cartridge",
-         "<p>Besides tape and disk, it looks in the slots for a cartridge with "
-         "&ldquo;YZ&rdquo; at <code>0x4010</code> and talks to it through "
-         "<code>0x8000</code> (<code>p01:60CB</code>).</p>" + LEIDO["en"]),
-        ("In the story, the hero is you",
-         "<p>The story sets &ldquo;&#12354;&#12394;&#12383;&rdquo; "
-         "(&ldquo;you&rdquo;) as the first name before introducing the "
-         "characters (<code>p04:6E5D</code>).</p>" + LEIDO["en"]),
-        ("The bosses are drawn with tiles",
-         "<p>None of the nine is a sprite: they are painted into the name "
-         "table as they appear. The one in scene 1 comes down row by row "
-         "to its place (<code>p10:8E0D</code>).</p>" + LEIDO["en"]),
-    ],
-}
 
 # (imagen, pie en castellano, pie en ingles)
 LOGOTIPO = "titulo.png"
@@ -160,3 +110,43 @@ GALERIA = [
      "Las 17 vi&ntilde;etas del marcador (<code>p12:733E</code>).",
      "The 17 status-panel pictures (<code>p12:733E</code>)."),
 ]
+ESTILO = '\n:root{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;--linea:#23262e;\n  --rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}\n@media (prefers-color-scheme:light){:root{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;\n  --panel:#f7f6f2;--linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}}\n:root[data-theme="dark"]{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;\n  --linea:#23262e;--rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}\n:root[data-theme="light"]{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;--panel:#f7f6f2;\n  --linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}\n*{box-sizing:border-box}\nbody{margin:0;background:var(--fondo);color:var(--tinta);padding:0 1.25rem 6rem;\n  font:15px/1.7 ui-monospace,"SF Mono",Menlo,Consolas,monospace}\n.w{max-width:1120px;margin:0 auto}\n.n{max-width:68ch}\nh1,h2,h3,h4{font-weight:400;text-wrap:balance}\na{color:var(--cyan)}\nimg{image-rendering:pixelated;max-width:100%;height:auto;display:block}\nheader.top{display:flex;flex-direction:column;align-items:center;gap:1.5rem;\n  padding:4rem 0 2rem;text-align:center}\nheader.top img{width:min(100%,642px)}\n.claim{max-width:60ch;color:var(--suave);font-size:1.05rem}\n.claim b{color:var(--tinta);font-weight:400}\n.ficha{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.5rem;width:100%;\n  font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);\n  border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:.85rem 0}\n.ficha b{color:var(--rojo);font-weight:400}\nnav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:1.25rem 0;\n  font-size:12px;letter-spacing:.08em;text-transform:uppercase}\nnav a{color:var(--suave);text-decoration:none;border-bottom:1px solid transparent}\nnav a:hover,nav a:focus{color:var(--tinta);border-bottom-color:var(--rojo)}\nnav.docs{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);\n  margin-bottom:1rem}\nsection{margin-top:4.5rem;scroll-margin-top:1rem}\nsection>h2{font-size:1rem;letter-spacing:.1em;text-transform:uppercase;\n  border-left:3px solid var(--rojo);padding-left:.9rem;margin:0 0 1.5rem}\n.cifras{display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea);\n  grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}\n.cifra{background:var(--panel);padding:1.1rem}\n.cifra b{display:block;font-size:1.7rem;color:var(--oro);font-weight:400;\n  font-variant-numeric:tabular-nums;line-height:1.2}\n.cifra span{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--suave)}\n.hall{border-top:1px solid var(--linea);padding-top:1.75rem;margin-top:2.5rem}\n.hall:first-of-type{border-top:0;padding-top:0;margin-top:0}\n.hall h3{margin:0 0 .75rem;font-size:1.15rem;color:var(--rojo)}\n.hall h4{color:var(--oro);margin:1.5rem 0 .5rem;font-size:.95rem}\n.hall p{margin:0 0 1rem}\npre.asm{background:var(--panel);border-left:2px solid var(--verde);margin:1.25rem 0;\n  padding:1rem 1.1rem;overflow-x:auto;font-size:13px;line-height:1.6;color:var(--tinta)}\n.par{display:grid;gap:1.25rem;grid-template-columns:1fr}\n@media(min-width:820px){.par{grid-template-columns:1fr 1fr}}\n.par figure{margin:0}\ntable{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:13px;display:block;\n  overflow-x:auto}\nth,td{text-align:left;padding:.5rem .75rem;border-bottom:1px solid var(--linea)}\nth{color:var(--suave);font-weight:400;font-size:11px;letter-spacing:.07em;text-transform:uppercase}\ntd.num{font-variant-numeric:tabular-nums;color:var(--oro)}\n.nivel{margin-top:2rem}\n.nivel h3{margin:0 0 .9rem;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}\n.nivel em{color:var(--cyan);font-style:normal}\n.sep{color:var(--suave);margin:0 .6rem}\n.rejilla{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}\n.rejilla figure{margin:0;background:var(--panel);box-shadow:0 0 0 1px var(--linea)}\n.rejilla figcaption{display:flex;justify-content:space-between;padding:.45rem .65rem;\n  font-size:11px;color:var(--suave);border-top:1px solid var(--linea)}\n.dir{font-variant-numeric:tabular-nums;color:var(--verde)}\nfooter{margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--linea);\n  color:var(--suave);font-size:12px}\n\n/* Aviso de trabajo en curso: tiene que verse antes que las cifras, porque un\n   100% mal leido hace mas dano que no ponerlo. */\n.aviso{background:#3a2a10;border-left:3px solid var(--oro);margin:1.5rem auto;\n  padding:1rem 1.2rem;max-width:900px;border-radius:4px}\n.aviso p{margin:0;color:var(--tinta);font-size:15px;line-height:1.65}\n.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));\n  gap:1.5rem;margin:1.5rem 0}\n.galeria figure{margin:0}\n.galeria img{width:100%;height:auto;image-rendering:pixelated;\n  border:1px solid var(--linea);border-radius:3px}\n.galeria figcaption{color:var(--suave);font-size:13px;margin-top:.5rem}\naudio{display:block;width:100%;max-width:640px;margin:.75rem 0 1.5rem}\n'
+
+EDITOR = 'Konami'
+
+# La portada: las cifras y el pie tal como estaban
+for _i, _c in {'es': ([('100 %', 'del binario explicado'), ('3.418', 'rutinas con nombre'), ('42,7 %', 'del listado comentado'), ('54.779', 'bytes de código'), ('207.365', 'bytes de datos'), ('0', 'bytes sin identificar')], 'El cartucho en cifras', 'Esto es trabajo de documentación y preservación: el código y los gráficos siguen siendo de sus autores y de Konami, y la imagen del cartucho no se distribuye.'), 'en': ([('100%', 'of the binary explained'), ('3,418', 'named routines'), ('42.7%', 'of the listing commented'), ('54,779', 'bytes of code'), ('207,365', 'bytes of data'), ('0', 'bytes unidentified')], 'The cartridge in numbers', 'This is documentation and preservation work: the code and artwork still belong to their authors and to Konami, and the cartridge image is not distributed.')}.items():
+    PORTADA[_i]["cifras"] = _c[0]
+    PORTADA[_i]["h_num"] = _c[1]
+    PORTADA[_i]["pie_leg"] = _c[2]
+
+PAGINAS = [
+    [('THE-GAME.html', 'EL-JUEGO.html', 'The game', 'El juego',
+      'what the game is and how it plays',
+      'qu&eacute; es el juego y c&oacute;mo se juega'),
+     ('THE-PICTURES.html', 'LAS-IMAGENES.html', 'What the cartridge draws', 'Lo que el cartucho dibuja',
+      'every picture drawn from the ROM, with its caption',
+      'todas las im&aacute;genes dibujadas desde la ROM, con su pie'),
+     ('THE-MUSIC.html', 'LA-MUSICA.html', 'The music', 'La m&#250;sica',
+      'the tunes, from its own sound engine',
+      'las m&uacute;sicas, de su propio motor de sonido')],
+    [('CURIOSITIES.html', 'CURIOSIDADES.html', 'Curiosities', 'Curiosidades',
+      'what turned up when taking it apart, and what is still open',
+      'lo que apareci&oacute; al desmontarlo y lo que queda abierto')],
+    [('UNDER-THE-HOOD.html', 'POR-DENTRO.html', 'Under the hood', 'Por dentro',
+      'getting started, the cartridge and the code',
+      'empezar, el cartucho y el c&oacute;digo')],
+]
+
+VIEJAS = {
+    'FINDINGS.html': 'CURIOSITIES.html',
+    'HALLAZGOS.html': 'CURIOSIDADES.html',
+    'GETTING-STARTED.html': 'UNDER-THE-HOOD.html',
+    'EMPEZAR.html': 'POR-DENTRO.html',
+    'OPEN-QUESTIONS.html': 'CURIOSITIES.html',
+    'PREGUNTAS-ABIERTAS.html': 'CURIOSIDADES.html',
+    'THE-CARTRIDGE.html': 'UNDER-THE-HOOD.html',
+    'EL-CARTUCHO.html': 'POR-DENTRO.html',
+    'THE-CODE.html': 'UNDER-THE-HOOD.html',
+    'EL-CODIGO.html': 'POR-DENTRO.html',
+}

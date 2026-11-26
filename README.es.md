@@ -24,7 +24,7 @@ La web: <https://antxiko.github.io/Shalom-disassembly/es/>
 
 La imagen del cartucho no se distribuye. Pon la tuya en la raíz como
 `shalom.rom` (sha256 `658ad7ef...`) y ejecuta `make`. Los detalles, en
-[EMPEZAR](docs/es/EMPEZAR.md).
+[EMPEZAR](docs/es/POR-DENTRO.md).
 
 ## Legal
 

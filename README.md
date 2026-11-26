@@ -24,7 +24,7 @@ The website: <https://antxiko.github.io/Shalom-disassembly/>
 
 The cartridge image is not distributed. Put yours in the root as `shalom.rom`
 (sha256 `658ad7ef...`) and run `make`. The details are in
-[GETTING-STARTED](docs/GETTING-STARTED.md).
+[GETTING-STARTED](docs/UNDER-THE-HOOD.md).
 
 ## Legal
 
